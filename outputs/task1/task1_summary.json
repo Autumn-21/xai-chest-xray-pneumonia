@@ -1,0 +1,76 @@
+{
+ "table": [
+  {
+   "split": "train",
+   "NORMAL": 1146,
+   "PNEUMONIA": 3296,
+   "Total": 4442,
+   "Patients": 2422
+  },
+  {
+   "split": "val",
+   "NORMAL": 203,
+   "PNEUMONIA": 587,
+   "Total": 790,
+   "Patients": 439
+  },
+  {
+   "split": "test",
+   "NORMAL": 234,
+   "PNEUMONIA": 390,
+   "Total": 624,
+   "Patients": 427
+  },
+  {
+   "split": "Total",
+   "NORMAL": 1583,
+   "PNEUMONIA": 4273,
+   "Total": 5856,
+   "Patients": 3118
+  }
+ ],
+ "subtypes": [
+  {
+   "split": "train",
+   "bacteria": 2160,
+   "normal": 1146,
+   "virus": 1136
+  },
+  {
+   "split": "val",
+   "bacteria": 378,
+   "normal": 203,
+   "virus": 209
+  },
+  {
+   "split": "test",
+   "bacteria": 242,
+   "normal": 234,
+   "virus": 148
+  }
+ ],
+ "checks": {
+  "patient_groups_in_train_and_val": 0,
+  "exact_duplicate_groups": 30,
+  "exact_duplicate_files": 62,
+  "duplicate_groups_across_splits": 0,
+  "duplicate_groups_with_label_conflict": 0,
+  "patient_ids_in_pool_and_test": 170,
+  "of_which_pneumonia_ids_with_matching_subtype": 0,
+  "note": "Patient IDs appear to be numbered separately in the train and test folders (e.g. person1 is bacterial in train but viral in test), so ID overlap cannot confirm or exclude shared patients."
+ },
+ "seed": 2021,
+ "val_fraction": 0.15,
+ "image_mode_counts": {
+  "L": 5573,
+  "RGB": 283
+ },
+ "orig_size": {
+  "w_min": 384,
+  "w_median": 1281.0,
+  "w_max": 2916,
+  "h_min": 127,
+  "h_median": 888.0,
+  "h_max": 2713
+ }
+}

@@ -1,0 +1,93 @@
+          deletion_vs_random_mean  ...  n_cases
+method                             ...         
+Grad-CAM                   -8.007  ...        8
+LIME                      -13.500  ...        8
+RISE                      -11.879  ...        8
+
+[3 rows x 5 columns]
+case_id   method  logodds_original  logodds_blurred
+    TP1 Grad-CAM             19.68            14.49
+    TP2 Grad-CAM             22.70            17.90
+    TP3 Grad-CAM              0.01            11.14
+    TN1 Grad-CAM             13.50           -12.00
+    TN2 Grad-CAM              3.93           -14.06
+    FP1 Grad-CAM             27.20            16.97
+    FP2 Grad-CAM              6.43            16.13
+    FP3 Grad-CAM              0.06            14.08
+                  spearman  top15_iou
+pair                                 
+Grad-CAM vs LIME     0.445      0.343
+Grad-CAM vs RISE     0.599      0.463
+LIME vs RISE         0.549      0.374
+method   Grad-CAM  LIME  RISE
+case_id                      
+FP1          0.09  0.36  0.55
+FP2          0.60  1.11  1.09
+FP3          0.51  1.08  0.99
+TN1          0.67  0.53  0.71
+TN2          0.50  0.75  0.85
+TP1          0.91  1.13  1.17
+TP2          0.88  1.26  1.05
+TP3          0.46  0.65  0.96
+{
+ "train": {
+  "auc_area_predicts_pneumonia": 0.9074680929022858,
+  "median_area_normal_mpx": 2.1729700000000003,
+  "median_area_pneumonia_mpx": 0.9088
+ },
+ "val": {
+  "auc_area_predicts_pneumonia": 0.9125426943379127,
+  "median_area_normal_mpx": 2.13593,
+  "median_area_pneumonia_mpx": 0.889856
+ },
+ "test": {
+  "auc_area_predicts_pneumonia": 0.9388888888888889,
+  "median_area_normal_mpx": 2.327083,
+  "median_area_pneumonia_mpx": 0.79328
+ },
+ "test_spearman_area_vs_model_p_within_class": {
+  "NORMAL": -0.4553120176415503,
+  "PNEUMONIA": -0.4223490031706984
+ },
+ "test_normal_auc_small_area_predicts_FP": 0.7109701492537313
+}
+{
+ "share_of_blurred_test_images_called_pneumonia": 1.0,
+ "share_blurred_called_pneumonia_true_normal": 1.0,
+ "p_pneumonia_uniform_images": {
+  "uniform grey 0": 0.9999998807907104,
+  "uniform grey 64": 1.0,
+  "uniform grey 128": 1.0,
+  "uniform grey 192": 1.0,
+  "uniform grey 255": 1.0
+ }
+}
+split  label    
+test   NORMAL       181.9
+       PNEUMONIA    140.8
+train  NORMAL       204.8
+       PNEUMONIA    140.9
+val    NORMAL       206.6
+       PNEUMONIA    142.8
+Name: sharpness, dtype: float64
+{
+ "median_sharpness": {
+  "test/NORMAL": 181.9,
+  "test/PNEUMONIA": 140.8,
+  "train/NORMAL": 204.8,
+  "train/PNEUMONIA": 140.9,
+  "val/NORMAL": 206.6,
+  "val/PNEUMONIA": 142.8
+ },
+ "test_normal_median_sharpness_TN": 168.81440270676904,
+ "test_normal_median_sharpness_FP": 189.4464313405,
+ "test_normal_auc_sharpness_predicts_FP": 0.40499999999999997,
+ "test_normal_spearman_sharpness_vs_p": 0.1788723608897413
+}
+          deletion_vs_random  insertion_vs_random  deletion_wins  insertion_wins  lung_ratio_median  border_mass_median                            cost
+method                                                                                                                                                 
+Grad-CAM              -8.007                7.712              7               7              0.556               0.465     1 forward + 1 backward pass
+LIME                 -13.500               10.009              8               7              0.915               0.340  151 s per image on 2 CPU cores
+RISE                 -11.879                6.478              7               6              0.976               0.275  224 s per image on 2 CPU cores
+Saved to outputs/xai
+XAI_DONE

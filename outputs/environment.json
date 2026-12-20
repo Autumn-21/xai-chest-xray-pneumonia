@@ -1,0 +1,23 @@
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+ "cpu_cores": 2,
+ "gpu": "none (CPU only)",
+ "packages": {
+  "torch": "2.16.0+cu132",
+  "torchvision": "0.29.2+cu132",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "scikit-learn": "1.9.1",
+  "scikit-image": "0.26.0",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "Pillow": "13.0.0",
+  "opencv-python": "5.0.0",
+  "lime": "0.2.0.1",
+  "grad-cam": "1.5.7",
+  "torchxrayvision": "1.5.7",
+  "joblib": "1.6.0",
+  "h5py": "3.16.0"
+ }
+}

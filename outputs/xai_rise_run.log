@@ -1,0 +1,18 @@
+TP1: mean masked log-odds 20.458 (233s)
+TP2: mean masked log-odds 20.944 (456s)
+TP3: mean masked log-odds 10.653 (671s)
+TN1: mean masked log-odds 4.924 (893s)
+TN2: mean masked log-odds -5.676 (1118s)
+FP1: mean masked log-odds 26.284 (1355s)
+FP2: mean masked log-odds 15.356 (1571s)
+FP3: mean masked log-odds 7.732 (1794s)
+case_id  mean_masked_logodds  sd_masked_logodds  lung_mass  lung_area  border_mass  seconds  spearman_half_vs_full
+    TP1               20.458              4.682      0.518      0.443        0.229  233.325                  0.878
+    TP2               20.944              3.998      0.446      0.425        0.282  222.203                  0.846
+    TP3               10.653              4.675      0.391      0.407        0.298  214.960                  0.911
+    TN1                4.924              2.844      0.244      0.344        0.259  222.693                  0.920
+    TN2               -5.676              4.487      0.316      0.371        0.276  224.565                  0.944
+    FP1               26.284              8.680      0.254      0.462        0.533  237.699                  0.882
+    FP2               15.356              5.374      0.551      0.504        0.267  215.546                  0.913
+    FP3                7.732              3.821      0.453      0.457        0.274  223.199                  0.906
+Saved to outputs/xai

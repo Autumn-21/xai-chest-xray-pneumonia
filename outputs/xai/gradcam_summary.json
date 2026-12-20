@@ -1,0 +1,109 @@
+{
+ "model": "M1",
+ "target_layer": "features[29] (ReLU after conv5_3), 14x14x512",
+ "explained_class": "predicted class",
+ "cases": [
+  "TP1",
+  "TP2",
+  "TP3",
+  "TN1",
+  "TN2",
+  "FP1",
+  "FP2",
+  "FP3"
+ ],
+ "case_stats": [
+  {
+   "case_id": "TP1",
+   "p_target": 1.0,
+   "lung_mass": 0.4036394953727722,
+   "lung_area": 0.44272161989795916,
+   "border_mass": 0.34732115268707275,
+   "spearman_vs_pytorch_grad_cam": 0.9999999999319935
+  },
+  {
+   "case_id": "TP2",
+   "p_target": 1.0,
+   "lung_mass": 0.37592756748199463,
+   "lung_area": 0.42508370535714285,
+   "border_mass": 0.39669013023376465,
+   "spearman_vs_pytorch_grad_cam": 0.9999999999562976
+  },
+  {
+   "case_id": "TP3",
+   "p_target": 0.5012654662132263,
+   "lung_mass": 0.1880561262369156,
+   "lung_area": 0.4069276147959184,
+   "border_mass": 0.5702134966850281,
+   "spearman_vs_pytorch_grad_cam": 0.9999999998871194
+  },
+  {
+   "case_id": "TN1",
+   "p_target": 0.9999985694885254,
+   "lung_mass": 0.22911939024925232,
+   "lung_area": 0.34361049107142855,
+   "border_mass": 0.18257497251033783,
+   "spearman_vs_pytorch_grad_cam": 0.9999999999153539
+  },
+  {
+   "case_id": "TN2",
+   "p_target": 0.9807204604148865,
+   "lung_mass": 0.18429504334926605,
+   "lung_area": 0.3709741709183674,
+   "border_mass": 0.24148644506931305,
+   "spearman_vs_pytorch_grad_cam": 0.999999999802169
+  },
+  {
+   "case_id": "FP1",
+   "p_target": 1.0,
+   "lung_mass": 0.0416405014693737,
+   "lung_area": 0.4619738520408163,
+   "border_mass": 0.699103832244873,
+   "spearman_vs_pytorch_grad_cam": 0.9999999997683889
+  },
+  {
+   "case_id": "FP2",
+   "p_target": 0.998389720916748,
+   "lung_mass": 0.3030935227870941,
+   "lung_area": 0.5035076530612245,
+   "border_mass": 0.6135264039039612,
+   "spearman_vs_pytorch_grad_cam": 0.9999999998689886
+  },
+  {
+   "case_id": "FP3",
+   "p_target": 0.5156701803207397,
+   "lung_mass": 0.23319637775421143,
+   "lung_area": 0.4574697066326531,
+   "border_mass": 0.5338762402534485,
+   "spearman_vs_pytorch_grad_cam": 0.9999999999044876
+  }
+ ],
+ "sanity_mean_spearman": {
+  "fc8 (classifier.6)": 0.03604644888050601,
+  "fc7 (classifier.3)": 0.04132665907676685,
+  "conv5_3": 0.035144967020084183,
+  "conv5_2": 0.0005470180373775002,
+  "conv5_1": -0.012962562121874412
+ },
+ "population_sample_size": 150,
+ "population_by_category": {
+  "TP": {
+   "lung_mass": 0.302,
+   "lung_area": 0.4166,
+   "lung_ratio": 0.6977,
+   "border_mass": 0.5012
+  },
+  "TN": {
+   "lung_mass": 0.2257,
+   "lung_area": 0.4058,
+   "lung_ratio": 0.6214,
+   "border_mass": 0.2726
+  },
+  "FP": {
+   "lung_mass": 0.2861,
+   "lung_area": 0.4592,
+   "lung_ratio": 0.6268,
+   "border_mass": 0.5535
+  }
+ }
+}

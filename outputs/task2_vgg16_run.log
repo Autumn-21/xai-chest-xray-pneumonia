@@ -1,0 +1,28 @@
+{'train': 4442, 'val': 790, 'test': 624}
+  train: 16/4442 (2s)
+  train: 656/4442 (79s)
+  train: 1296/4442 (158s)
+  train: 1936/4442 (238s)
+  train: 2576/4442 (316s)
+  train: 3216/4442 (393s)
+  train: 3856/4442 (468s)
+  val: 16/790 (2s)
+  val: 656/790 (85s)
+  test: 16/624 (2s)
+Cached: {'train': (4442, 512, 14, 14), 'val': (790, 512, 14, 14), 'test': (624, 512, 14, 14)}
+M2 C=0.001  validation macro-F1 0.9521
+M2 C=0.003  validation macro-F1 0.9628
+M2 C=0.01   validation macro-F1 0.9708
+M2 C=0.03   validation macro-F1 0.9724
+M2 C=0.1    validation macro-F1 0.9642
+M2 C=0.3    validation macro-F1 0.9640
+M2 C=1.0    validation macro-F1 0.9625
+M2 selected C=0.03: validation F1(pneumonia) 0.9854, macro-F1 0.9724
+M1 trainable parameters: 23,868,930 of 134,268,738
+M1 epoch 1/6 loss 0.1606 acc 0.935 | val F1(pn) 0.9789 macro-F1 0.9577 AUC 0.9968 (158s)
+M1 epoch 2/6 loss 0.0632 acc 0.978 | val F1(pn) 0.9906 macro-F1 0.9817 AUC 0.9991 (150s)
+M1 epoch 3/6 loss 0.0411 acc 0.985 | val F1(pn) 0.9782 macro-F1 0.9601 AUC 0.9990 (146s)
+M1 epoch 4/6 loss 0.0443 acc 0.985 | val F1(pn) 0.9907 macro-F1 0.9817 AUC 0.9992 (158s)
+M1 epoch 5/6 loss 0.0163 acc 0.994 | val F1(pn) 0.9592 macro-F1 0.9287 AUC 0.9993 (184s)
+M1 epoch 6/6 loss 0.0252 acc 0.991 | val F1(pn) 0.9906 macro-F1 0.9817 AUC 0.9991 (175s)
+M1 best epoch: {'macro_f1': 0.98173890202259, 'epoch': 2, 'f1_pneumonia': 0.9906382978723405}

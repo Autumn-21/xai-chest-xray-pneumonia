@@ -1,0 +1,35 @@
+Explaining model M1
+{'TP': 390, 'FP': 134, 'TN': 100}
+No FN cases for M1 on the test set - category unavailable
+case_id                        file     label pred_label  p_pneumonia  subtype
+    TP1  person99_bacteria_474.jpeg PNEUMONIA  PNEUMONIA     1.000000 bacteria
+    TP2 person100_bacteria_475.jpeg PNEUMONIA  PNEUMONIA     1.000000 bacteria
+    TP3       person3_virus_17.jpeg PNEUMONIA  PNEUMONIA     0.501266    virus
+    TN1           IM-0103-0001.jpeg    NORMAL     NORMAL     0.000001   normal
+    TN2   NORMAL2-IM-0112-0001.jpeg    NORMAL     NORMAL     0.019280   normal
+    FP1   NORMAL2-IM-0238-0001.jpeg    NORMAL  PNEUMONIA     1.000000   normal
+    FP2   NORMAL2-IM-0381-0001.jpeg    NORMAL  PNEUMONIA     0.998390   normal
+    FP3   NORMAL2-IM-0132-0001.jpeg    NORMAL  PNEUMONIA     0.515670   normal
+case_id  p_target  lung_mass  lung_area  border_mass  spearman_vs_pytorch_grad_cam
+    TP1     1.000      0.404      0.443        0.347                           1.0
+    TP2     1.000      0.376      0.425        0.397                           1.0
+    TP3     0.501      0.188      0.407        0.570                           1.0
+    TN1     1.000      0.229      0.344        0.183                           1.0
+    TN2     0.981      0.184      0.371        0.241                           1.0
+    FP1     1.000      0.042      0.462        0.699                           1.0
+    FP2     0.998      0.303      0.504        0.614                           1.0
+    FP3     0.516      0.233      0.457        0.534                           1.0
+                     mean    min    max
+randomised_up_to                       
+fc8 (classifier.6)  0.036 -0.223  0.505
+fc7 (classifier.3)  0.041 -0.359  0.463
+conv5_3             0.035 -0.223  0.406
+conv5_2             0.001 -0.286  0.246
+conv5_1            -0.013 -0.158  0.315
+         lung_mass        lung_area        lung_ratio        border_mass       
+              mean median      mean median       mean median        mean median
+category                                                                       
+FP           0.306  0.286     0.458  0.459      0.662  0.627       0.546  0.553
+TN           0.240  0.226     0.402  0.406      0.602  0.621       0.271  0.273
+TP           0.283  0.302     0.409  0.417      0.679  0.698       0.478  0.501
+Saved to outputs/xai

@@ -1,0 +1,10 @@
+split                      model  f1_pneumonia  f1_normal  macro_f1  accuracy  precision  recall_sensitivity  specificity  roc_auc  tn  fp  fn  tp
+  val        M1 VGG16 fine-tuned        0.9906     0.9728    0.9817    0.9861     0.9898              0.9915       0.9704   0.9991 197   6   5 582
+  val M2 VGG16 features + LogReg        0.9854     0.9594    0.9724    0.9785     0.9965              0.9744       0.9901   0.9977 201   2  15 572
+  val        M3 CNN from scratch        0.9865     0.9598    0.9731    0.9797     0.9798              0.9932       0.9409   0.9962 191  12   4 583
+ test        M1 VGG16 fine-tuned        0.8534     0.5988    0.7261    0.7853     0.7443              1.0000       0.4274   0.9242 100 134   0 390
+ test M2 VGG16 features + LogReg        0.8587     0.6361    0.7474    0.7965     0.7583              0.9897       0.4744   0.9401 111 123   4 386
+ test        M3 CNN from scratch        0.8377     0.5370    0.6873    0.7596     0.7247              0.9923       0.3718   0.9384  87 147   3 387
+
+Model selected for XAI (best validation macro-F1): M1 VGG16 fine-tuned
+Saved to outputs/task2

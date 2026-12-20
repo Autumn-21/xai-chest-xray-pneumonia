@@ -1,0 +1,9 @@
+case_id,category,which,cache_file,file,label,y,pred,pred_label,p_pneumonia,target,subtype,orig_w,orig_h
+TP1,TP,most confident,test__PNEUMONIA__person99_bacteria_474.png,person99_bacteria_474.jpeg,PNEUMONIA,1,1,PNEUMONIA,1.0,1,bacteria,1704,1122
+TP2,TP,median confidence,test__PNEUMONIA__person100_bacteria_475.png,person100_bacteria_475.jpeg,PNEUMONIA,1,1,PNEUMONIA,1.0,1,bacteria,1106,762
+TP3,TP,least confident (nearest the 0.5 threshold),test__PNEUMONIA__person3_virus_17.png,person3_virus_17.jpeg,PNEUMONIA,1,1,PNEUMONIA,0.5012655,1,virus,1344,1120
+TN1,TN,most confident,test__NORMAL__IM-0103-0001.png,IM-0103-0001.jpeg,NORMAL,0,0,NORMAL,1.3728962e-06,0,normal,1970,2085
+TN2,TN,median confidence,test__NORMAL__NORMAL2-IM-0112-0001.png,NORMAL2-IM-0112-0001.jpeg,NORMAL,0,0,NORMAL,0.019279502,0,normal,2266,1843
+FP1,FP,most confident,test__NORMAL__NORMAL2-IM-0238-0001.png,NORMAL2-IM-0238-0001.jpeg,NORMAL,0,1,PNEUMONIA,1.0,1,normal,1440,1064
+FP2,FP,median confidence,test__NORMAL__NORMAL2-IM-0381-0001.png,NORMAL2-IM-0381-0001.jpeg,NORMAL,0,1,PNEUMONIA,0.9983897,1,normal,2010,1705
+FP3,FP,least confident (nearest the 0.5 threshold),test__NORMAL__NORMAL2-IM-0132-0001.png,NORMAL2-IM-0132-0001.jpeg,NORMAL,0,1,PNEUMONIA,0.5156702,1,normal,2115,1792

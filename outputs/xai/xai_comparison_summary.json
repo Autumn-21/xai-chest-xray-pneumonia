@@ -1,0 +1,92 @@
+{
+ "model": "M1",
+ "faithfulness": {
+  "Grad-CAM": {
+   "deletion_vs_random_mean": -8.0065,
+   "insertion_vs_random_mean": 7.7115,
+   "cases_deletion_better_than_random": 7,
+   "cases_insertion_better_than_random": 7,
+   "n_cases": 8
+  },
+  "LIME": {
+   "deletion_vs_random_mean": -13.5001,
+   "insertion_vs_random_mean": 10.0089,
+   "cases_deletion_better_than_random": 8,
+   "cases_insertion_better_than_random": 7,
+   "n_cases": 8
+  },
+  "RISE": {
+   "deletion_vs_random_mean": -11.8787,
+   "insertion_vs_random_mean": 6.4781,
+   "cases_deletion_better_than_random": 7,
+   "cases_insertion_better_than_random": 6,
+   "n_cases": 8
+  }
+ },
+ "baseline_check": {
+  "share_of_blurred_test_images_called_pneumonia": 1.0,
+  "share_blurred_called_pneumonia_true_normal": 1.0,
+  "p_pneumonia_uniform_images": {
+   "uniform grey 0": 0.9999998807907104,
+   "uniform grey 64": 1.0,
+   "uniform grey 128": 1.0,
+   "uniform grey 192": 1.0,
+   "uniform grey 255": 1.0
+  }
+ },
+ "sharpness_check": {
+  "median_sharpness": {
+   "test/NORMAL": 181.9,
+   "test/PNEUMONIA": 140.8,
+   "train/NORMAL": 204.8,
+   "train/PNEUMONIA": 140.9,
+   "val/NORMAL": 206.6,
+   "val/PNEUMONIA": 142.8
+  },
+  "test_normal_median_sharpness_TN": 168.81440270676904,
+  "test_normal_median_sharpness_FP": 189.4464313405,
+  "test_normal_auc_sharpness_predicts_FP": 0.40499999999999997,
+  "test_normal_spearman_sharpness_vs_p": 0.1788723608897413
+ },
+ "agreement": {
+  "Grad-CAM vs LIME": {
+   "spearman": 0.4453,
+   "top15_iou": 0.3428
+  },
+  "Grad-CAM vs RISE": {
+   "spearman": 0.5992,
+   "top15_iou": 0.4632
+  },
+  "LIME vs RISE": {
+   "spearman": 0.5493,
+   "top15_iou": 0.3742
+  }
+ },
+ "lung_ratio_median": {
+  "Grad-CAM": 0.556,
+  "LIME": 0.915,
+  "RISE": 0.976
+ },
+ "shortcut_image_size": {
+  "train": {
+   "auc_area_predicts_pneumonia": 0.9074680929022858,
+   "median_area_normal_mpx": 2.1729700000000003,
+   "median_area_pneumonia_mpx": 0.9088
+  },
+  "val": {
+   "auc_area_predicts_pneumonia": 0.9125426943379127,
+   "median_area_normal_mpx": 2.13593,
+   "median_area_pneumonia_mpx": 0.889856
+  },
+  "test": {
+   "auc_area_predicts_pneumonia": 0.9388888888888889,
+   "median_area_normal_mpx": 2.327083,
+   "median_area_pneumonia_mpx": 0.79328
+  },
+  "test_spearman_area_vs_model_p_within_class": {
+   "NORMAL": -0.4553120176415503,
+   "PNEUMONIA": -0.4223490031706984
+  },
+  "test_normal_auc_small_area_predicts_FP": 0.7109701492537313
+ }
+}

@@ -1,0 +1,15 @@
+Training-split pixel mean/std (0-1 scale): 0.4823 0.2362
+M3 parameters: 393,826
+M3 epoch 1/12 loss 0.3307 acc 0.870 | val F1(pn) 0.9480 macro-F1 0.8991 AUC 0.9732 (96s)
+M3 epoch 2/12 loss 0.1992 acc 0.919 | val F1(pn) 0.9315 macro-F1 0.8330 AUC 0.9895 (104s)
+M3 epoch 3/12 loss 0.1819 acc 0.932 | val F1(pn) 0.8821 macro-F1 0.8236 AUC 0.9894 (103s)
+M3 epoch 4/12 loss 0.1534 acc 0.943 | val F1(pn) 0.9739 macro-F1 0.9473 AUC 0.9946 (106s)
+M3 epoch 5/12 loss 0.1374 acc 0.945 | val F1(pn) 0.9474 macro-F1 0.8795 AUC 0.9912 (102s)
+M3 epoch 6/12 loss 0.1320 acc 0.948 | val F1(pn) 0.9582 macro-F1 0.9081 AUC 0.9956 (99s)
+M3 epoch 7/12 loss 0.1184 acc 0.955 | val F1(pn) 0.9743 macro-F1 0.9509 AUC 0.9951 (104s)
+M3 epoch 8/12 loss 0.1047 acc 0.962 | val F1(pn) 0.9749 macro-F1 0.9533 AUC 0.9965 (101s)
+M3 epoch 9/12 loss 0.1304 acc 0.952 | val F1(pn) 0.9865 macro-F1 0.9731 AUC 0.9962 (102s)
+M3 epoch 10/12 loss 0.1123 acc 0.960 | val F1(pn) 0.9814 macro-F1 0.9629 AUC 0.9964 (100s)
+M3 epoch 11/12 loss 0.1096 acc 0.957 | val F1(pn) 0.9686 macro-F1 0.9428 AUC 0.9963 (102s)
+M3 epoch 12/12 loss 0.0928 acc 0.966 | val F1(pn) 0.9848 macro-F1 0.9697 AUC 0.9974 (102s)
+M3 best epoch: {'macro_f1': 0.973131307978131, 'epoch': 9, 'f1_pneumonia': 0.9864636209813875}

@@ -1,0 +1,17 @@
+Found 5856 image files under ../chest_xray
+
+Images per source folder:
+label         NORMAL  PNEUMONIA   All
+source_split                         
+test             234        390   624
+train           1341       3875  5216
+val                8          8    16
+All             1583       4273  5856
+
+Unreadable images: 0
+Colour modes: {'L': 5573, 'RGB': 283}
+RGB images with identical channels: 283/283
+Original width  min/median/max: 384/1281/2916
+Original height min/median/max: 127/888/2713
+Exact duplicate files (same MD5): 62 in 30 groups
+Manifest written to data/manifest.csv; 224x224 PNGs in data/cache224/ - complete (0s)

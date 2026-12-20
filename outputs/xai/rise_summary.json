@@ -1,0 +1,89 @@
+{
+ "model": "M1",
+ "n_masks": 1500,
+ "grid": 8,
+ "p_keep": 0.5,
+ "hidden_value": "Gaussian-blurred image (sigma 10 px)",
+ "case_stats": [
+  {
+   "case_id": "TP1",
+   "mean_masked_logodds": 20.45754051208496,
+   "sd_masked_logodds": 4.682138442993164,
+   "lung_mass": 0.5184853076934814,
+   "lung_area": 0.44272161989795916,
+   "border_mass": 0.22913020849227905,
+   "seconds": 233.3254406452179,
+   "spearman_half_vs_full": 0.8784158724301513
+  },
+  {
+   "case_id": "TP2",
+   "mean_masked_logodds": 20.943645477294922,
+   "sd_masked_logodds": 3.9976372718811035,
+   "lung_mass": 0.4460638761520386,
+   "lung_area": 0.42508370535714285,
+   "border_mass": 0.2823835611343384,
+   "seconds": 222.20264959335327,
+   "spearman_half_vs_full": 0.8463535004127879
+  },
+  {
+   "case_id": "TP3",
+   "mean_masked_logodds": 10.653287887573242,
+   "sd_masked_logodds": 4.6750030517578125,
+   "lung_mass": 0.39068904519081116,
+   "lung_area": 0.4069276147959184,
+   "border_mass": 0.2980145215988159,
+   "seconds": 214.96048426628113,
+   "spearman_half_vs_full": 0.9110675457237764
+  },
+  {
+   "case_id": "TN1",
+   "mean_masked_logodds": 4.923606872558594,
+   "sd_masked_logodds": 2.844341516494751,
+   "lung_mass": 0.24358312785625458,
+   "lung_area": 0.34361049107142855,
+   "border_mass": 0.25893324613571167,
+   "seconds": 222.6925389766693,
+   "spearman_half_vs_full": 0.9204902105298233
+  },
+  {
+   "case_id": "TN2",
+   "mean_masked_logodds": -5.676365852355957,
+   "sd_masked_logodds": 4.48682165145874,
+   "lung_mass": 0.31586894392967224,
+   "lung_area": 0.3709741709183674,
+   "border_mass": 0.2761193811893463,
+   "seconds": 224.5650646686554,
+   "spearman_half_vs_full": 0.9437207276372587
+  },
+  {
+   "case_id": "FP1",
+   "mean_masked_logodds": 26.28449821472168,
+   "sd_masked_logodds": 8.679823875427246,
+   "lung_mass": 0.2537563741207123,
+   "lung_area": 0.4619738520408163,
+   "border_mass": 0.5329378843307495,
+   "seconds": 237.69947123527527,
+   "spearman_half_vs_full": 0.8823397603493235
+  },
+  {
+   "case_id": "FP2",
+   "mean_masked_logodds": 15.35644817352295,
+   "sd_masked_logodds": 5.374329090118408,
+   "lung_mass": 0.5513160228729248,
+   "lung_area": 0.5035076530612245,
+   "border_mass": 0.2668563425540924,
+   "seconds": 215.5461549758911,
+   "spearman_half_vs_full": 0.9131579544517147
+  },
+  {
+   "case_id": "FP3",
+   "mean_masked_logodds": 7.7322773933410645,
+   "sd_masked_logodds": 3.820983648300171,
+   "lung_mass": 0.453499436378479,
+   "lung_area": 0.4574697066326531,
+   "border_mass": 0.2740759253501892,
+   "seconds": 223.1985330581665,
+   "spearman_half_vs_full": 0.9064123892082487
+  }
+ ]
+}

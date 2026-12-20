@@ -1,0 +1,128 @@
+{
+ "model": "M1",
+ "num_samples": 1000,
+ "n_segments": 100,
+ "compactness": 0.2,
+ "kernel_width": 0.25,
+ "hidden_value": "Gaussian-blurred image (sigma 10 px)",
+ "case_stats": [
+  {
+   "case_id": "TP1",
+   "n_superpixels": 97,
+   "surrogate_r2": 0.7444364738116058,
+   "surrogate_local_pred": 17.30424684095097,
+   "model_logodds_target": 19.683822631835938,
+   "n_positive": 47,
+   "top5_share_of_positive": 0.44990768339439424,
+   "lung_mass": 0.5018120408058167,
+   "lung_area": 0.44272161989795916,
+   "border_mass": 0.26228442788124084,
+   "seconds": 156.17600440979004
+  },
+  {
+   "case_id": "TP2",
+   "n_superpixels": 99,
+   "surrogate_r2": 0.7014061217766223,
+   "surrogate_local_pred": 17.50850470906184,
+   "model_logodds_target": 22.698841094970703,
+   "n_positive": 53,
+   "top5_share_of_positive": 0.42658561561070363,
+   "lung_mass": 0.5359519720077515,
+   "lung_area": 0.42508370535714285,
+   "border_mass": 0.21821801364421844,
+   "seconds": 154.38014221191406
+  },
+  {
+   "case_id": "TP3",
+   "n_superpixels": 98,
+   "surrogate_r2": 0.6946273573943753,
+   "surrogate_local_pred": 2.4099786284565656,
+   "model_logodds_target": 0.005061894655227661,
+   "n_positive": 36,
+   "top5_share_of_positive": 0.4921330804989558,
+   "lung_mass": 0.26588067412376404,
+   "lung_area": 0.4069276147959184,
+   "border_mass": 0.5225216746330261,
+   "seconds": 149.99716925621033
+  },
+  {
+   "case_id": "TN1",
+   "n_superpixels": 98,
+   "surrogate_r2": 0.8253745490105352,
+   "surrogate_local_pred": 15.667915754280887,
+   "model_logodds_target": 13.498586654663086,
+   "n_positive": 76,
+   "top5_share_of_positive": 0.30616832831427154,
+   "lung_mass": 0.1831703931093216,
+   "lung_area": 0.34361049107142855,
+   "border_mass": 0.4020889699459076,
+   "seconds": 148.50655102729797
+  },
+  {
+   "case_id": "TN2",
+   "n_superpixels": 96,
+   "surrogate_r2": 0.7788687833795545,
+   "surrogate_local_pred": 5.490194146188223,
+   "model_logodds_target": 3.9292445182800293,
+   "n_positive": 56,
+   "top5_share_of_positive": 0.35422760084722593,
+   "lung_mass": 0.2796323895454407,
+   "lung_area": 0.3709741709183674,
+   "border_mass": 0.30056995153427124,
+   "seconds": 154.42912316322327
+  },
+  {
+   "case_id": "FP1",
+   "n_superpixels": 98,
+   "surrogate_r2": 0.913024367116581,
+   "surrogate_local_pred": 28.85924270028643,
+   "model_logodds_target": 27.199386596679688,
+   "n_positive": 43,
+   "top5_share_of_positive": 0.7375530848673248,
+   "lung_mass": 0.1657232642173767,
+   "lung_area": 0.4619738520408163,
+   "border_mass": 0.599413275718689,
+   "seconds": 143.90120148658752
+  },
+  {
+   "case_id": "FP2",
+   "n_superpixels": 98,
+   "surrogate_r2": 0.7377727740911209,
+   "surrogate_local_pred": 4.673567089032442,
+   "model_logodds_target": 6.429692268371582,
+   "n_positive": 45,
+   "top5_share_of_positive": 0.43997033699152427,
+   "lung_mass": 0.5599396824836731,
+   "lung_area": 0.5035076530612245,
+   "border_mass": 0.3360842168331146,
+   "seconds": 141.07135319709778
+  },
+  {
+   "case_id": "FP3",
+   "n_superpixels": 99,
+   "surrogate_r2": 0.5669570794649363,
+   "surrogate_local_pred": -0.2100259254261143,
+   "model_logodds_target": 0.06270113587379456,
+   "n_positive": 42,
+   "top5_share_of_positive": 0.3490494335902693,
+   "lung_mass": 0.4924984276294708,
+   "lung_area": 0.4574697066326531,
+   "border_mass": 0.3448757529258728,
+   "seconds": 158.2815339565277
+  }
+ ],
+ "stability": [
+  {
+   "case_id": "TP1",
+   "seed": 2022,
+   "spearman_with_seed_2021": 0.8696102898008784,
+   "top15pct_iou": 0.632360915302028
+  },
+  {
+   "case_id": "FP1",
+   "seed": 2022,
+   "spearman_with_seed_2021": 0.6946289400115411,
+   "top15pct_iou": 0.44300642316172945
+  }
+ ]
+}

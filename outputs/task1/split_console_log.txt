@@ -1,0 +1,24 @@
+Readable images: 5856
+Input X: 5856 images of shape (224, 224) uint8 | target y: [1583 4273] (NORMAL, PNEUMONIA)
+{
+ "patient_groups_in_train_and_val": 0,
+ "exact_duplicate_groups": 30,
+ "exact_duplicate_files": 62,
+ "duplicate_groups_across_splits": 0,
+ "duplicate_groups_with_label_conflict": 0,
+ "patient_ids_in_pool_and_test": 170,
+ "of_which_pneumonia_ids_with_matching_subtype": 0,
+ "note": "Patient IDs appear to be numbered separately in the train and test folders (e.g. person1 is bacterial in train but viral in test), so ID overlap cannot confirm or exclude shared patients."
+}
+label  NORMAL  PNEUMONIA  Total  Patients
+split                                    
+train    1146       3296   4442      2422
+val       203        587    790       439
+test      234        390    624       427
+Total    1583       4273   5856      3118
+subtype  bacteria  normal  virus
+split                           
+train        2160    1146   1136
+val           378     203    209
+test          242     234    148
+Saved data/split.csv and outputs/task1
